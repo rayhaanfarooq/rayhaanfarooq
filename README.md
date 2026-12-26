@@ -1,57 +1,76 @@
-🚀 Passionate Software Developer | Incoming Shopify Intern | Building AI-Powered Experiences
+# Hey, I'm Rayhaan 👋
 
-Hello, world! 👋 I'm Rayhaan, a Computer Science student at Carleton University with a concentration in AI/ML and a minor in Statistics (CGPA: 3.95). I’m a driven software developer blending full-stack development with AI to create real-world solutions that empower users and streamline engineering processes.
+**Software Engineer | LLM Inference & Cloud/DevOps | Incoming GenAI Intern @ Loblaw Digital**
+*Prev. Fullscript, Shopify, Ross Video*
 
-💻 Technical Proficiencies
-Languages & Technologies: Typescript, JavaScript, Python, Java, C++, SQL, HTML, CSS, Bash
-Frameworks & Tools: React.js, Next.js, Node.js, Tailwind CSS, Ruby on Rails, Firebase, Supabase, PostgreSQL, Docker, Jenkins, AWS, QNX
-Developer Tools: Git, GitHub, GitLab, Linux, Vim, Raspberry Pi, Stripe API, OpenAI API
+I’m a fourth-year Computer Science student at Carleton University (AI/ML Concentration, **3.95/4.00 CGPA**) focused on production AI systems, agentic workflows, and full-stack engineering.
 
+Right now, I’m diving deep into **LLM inference** and **Cloud / DevOps** — actively contributing to **[vLLM](https://github.com/vllm-project/vllm)** while building my own inference engines and serving projects from the ground up.
 
-🧠 Notable Internships
-💼 Shopify (Fall 2025): Incoming Software Engineer Intern
-🎥 Ross Video (Summer 2025): Built a RAG-powered AI chatbot with Dockerized full-stack deployment, automating internal knowledge retrieval and reducing onboarding time by 50%
-📚 Carleton University (Winter 2025): Teaching Assistant for 200+ students, improving exam scores by 20% and enhancing code efficiency by 30%
+---
 
+## 🧠 Experience
 
-🛠️ Projects
-RavenHaven – Event discovery app for university clubs using React, Ruby on Rails, PostgreSQL, and AWS
-Flash.AI – Open-source AI flashcard generator using OpenAI API and Stripe
-Herb – Remote-controlled disaster response rover (Top 3 @ uOttaHack7)
+- **Loblaw Digital** *(Winter 2027)* — *Incoming Software Engineer Intern, Generative AI*
+- **Fullscript** *(May – Dec 2026)* — *Software Engineer Intern, AI Agents & Search Engine*
+  - Led end-to-end development of **Storefront Protocols** for Fullscript Assist across Elixir, Rails/GraphQL, and React, driving **1,390** AI-created protocols in two weeks, **56%** peak daily share, and **70–85%** faster build times.
+  - Integrated the **NatMed** clinical database into Assist's concurrent research pipeline with a Top-K LLM reranker and caching, shrinking model context by **95–99%** and cutting NatMed LLM costs by **90%+**.
+  - Built LLM-as-judge evaluation harnesses and expanded OpenTelemetry/Langfuse observability to surface **5–15%** of previously untracked AI spend.
+- **Shopify** *(Fall 2025)* — *Software Engineer Intern, People, HR & Talent Engineering*
+  - Built a full-stack Rails platform replacing **15+** spreadsheets for **300+** interns (**10×** reduction in admin workload), centralized **2,000+** records in BigQuery, and implemented a **Gale–Shapley** matching engine that cut team allocation time from **4 weeks to under 10 minutes**.
+- **Ross Video** *(Summer 2025)* — *Software Engineer Intern, AI Tools & Test Automation*
+  - Built a containerized internal **RAG AI chatbot** (**80%+** faster setup) and an automated Python/Java/Jenkins RAG ingestion pipeline backed by AWS S3 (**90%+** less manual document processing).
+- **Carleton University** — *Teaching Assistant, Abstract Data Structures & Algorithms*
 
+---
 
-🎓 Education
-Carleton University
-BSc in Computer Science (Honours), AI/ML Concentration, Statistics Minor
-Expected Graduation: May 2028 | Co-op Program | CGPA: 3.95/4.0
+## 🛠️ Open Source & Projects
 
-🌟 Leadership & Impact
-cuHacking (2024–Present): Sponsorship Coordinator
-Secured $20K+ in funding and increased membership visibility 3x
-Hack the Hill (2023–2024): Sponsorship Coordinator + Developer
-Raised $90K+, increased engagement by 30%, and launched outreach to 50+ sponsors
+- **[vLLM](https://github.com/vllm-project/vllm)** *(2026 – Present)* — Actively contributing to vLLM, an open-source high-throughput LLM inference and serving engine.
+- **[WhatsUpMarket](https://whatsupmarket.netlify.app)** *(Python, Alpha Vantage API, Cloudflare Workers, PostgreSQL)* — Market intelligence platform serving **1,000+ users** with real-time trading data, Python impact/sector classifiers, and automated Discord webhook routing.
+- **Jobber** *(Go, Cloudflare Workers, Discord API, Raspberry Pi)* — Self-hosted job alert system detecting postings in real time and growing a **1,000+** member Discord community.
 
+---
 
-🌱 Current Focus
-Growing full-stack + AI development skills
-Scaling SaaS projects and exploring RAG (retrieval-augmented generation) systems
-Continuing to bridge technical and business impact through student-led innovation
+## 💻 Technical Proficiencies
 
+- **Languages:** TypeScript, JavaScript, Python, Go, Java, Ruby, Elixir, C++, C, SQL, Haskell, Rust
+- **Frameworks & Libraries:** React.js, Next.js, Node.js, Ruby on Rails, Phoenix, TailwindCSS, GraphQL
+- **Databases & Cloud:** PostgreSQL, MySQL, Kafka, AWS, GCP, Kubernetes, OpenSearch, Turbopuffer
+- **Developer Tools:** Docker, Git, Jenkins, Linux, QNX, Grafana, OpenTelemetry, Langfuse, Stripe, MCP
 
-🎨 Beyond Code
+---
+
+## 🌟 Leadership & Impact
+
+- **cuHacking & Hack The Hill** *(2023 – 2025)* — *2× Sponsorship Coordinator*
+  - Raised **$110K+** from **20+** sponsors across two of Ottawa’s largest hackathons (**1,400+** attendees) while leading a team of **50+**.
+
+---
+
+## 🌱 Currently Focused On
+
+- Contributing to open-source LLM inference infrastructure (**[vLLM](https://github.com/vllm-project/vllm)**) and building my own inference projects
+- Deepening my **Cloud & DevOps** fundamentals (containers, orchestration, observability, and deployment pipelines)
+- Preparing for Winter 2027 on Loblaw Digital's Generative AI team
+
+---
+
+## 🎨 Beyond Code
+
 When I’m not building, you’ll find me:
+- Collecting and studying colognes
+- Hitting the gym
+- Reading papers on emerging AI & systems research
+- Playing soccer or exploring the outdoors
+- Researching the fascinating world of honey 🍯
 
-Collecting and studying colognes
-Hitting the gym
-Reading academic papers on emerging tech
-Playing soccer or exploring the outdoors
-Researching the fascinating world of honey 🍯
+---
 
+## 📫 Let’s Connect
 
-📫 Let’s Connect
-Let’s build something awesome together – whether it’s a startup idea, open-source project, or just an interesting conversation!
+Always down to chat about LLM inference, Cloud/DevOps, open-source work, or interesting problems worth solving.
 
-🔗 LinkedIn: https://www.linkedin.com/in/rayhaanfarooq/ | 📧 rayhaanfarooq@outlook.com | 🌐 Portfolio: rayhaanfarooq.com
+🔗 [LinkedIn](https://www.linkedin.com/in/rayhaanfarooq/) · 🌐 [rayhaanfarooq.com](https://rayhaanfarooq.com) · 📧 [rayhaanfarooq@outlook.com](mailto:rayhaanfarooq@outlook.com)
 
-“The most powerful skill is communication. In code, in teams, and in life.”
-
+> *“The most powerful skill is communication. In code, in teams, and in life.”*
